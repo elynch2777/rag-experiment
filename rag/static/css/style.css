@@ -1,0 +1,59 @@
+html{
+    background: black;
+    color: white;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+.chatBox{
+    background-color: rgb(199, 194, 194);
+    color: cyan;
+    font-family: 'Courier New', Courier, monospace;
+    min-height: 512px;
+    max-height: 512px;
+    min-width: 256px;
+    border-radius: 12px;
+    overflow: scroll;
+}
+
+.userInput{
+    background-color: rgb(199, 194, 194);
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    min-height: 128px;
+    max-height: 128px;
+    min-width: 256px;
+    max-width: 256px;
+    border-radius: 12px;
+    resize: none;
+    padding: 16px;
+}
+
+.textBubble {
+    background-color: white;
+    color: black;
+    border-radius: 12px;
+    border: 2px;
+    border-color: black;
+    padding-top: 12px;
+    padding-left: 16px;
+    margin-top: 12px;
+    max-width: 75%;
+}
+
+.textBubble:hover{
+    background-color: rgb(239, 239, 239);
+    cursor: pointer;
+}
+
+.submitBtn {
+    width: 256px;
+    height: 32px;
+    background-color: rgb(147, 227, 227);
+    color: white;
+    border-radius: 8px;
+}
+
+.submitBtn:hover{
+    background-color: rgb(104, 157, 157);
+    cursor: pointer;
+}
